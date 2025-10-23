@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environments
+.venv/
+venv/
+env/
+
+# Data & artifacts (large)
+augmented_matrices/
+*.npy
+*.npz
+*.pth
+
+# Training outputs
+models/
+savedlosses/
+output/
+file/
+draw/
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
